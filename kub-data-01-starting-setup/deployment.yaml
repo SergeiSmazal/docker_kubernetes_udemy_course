@@ -14,4 +14,4 @@ spec:
     spec:
       containers:
         - name: story
-          image: vorobevse86/kub-data-demo
+          image: vorobevse86/kub-data-demo:1
