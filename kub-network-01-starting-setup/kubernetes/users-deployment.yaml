@@ -17,6 +17,4 @@ spec:
           image: vorobevse86/kub-demo-users:latest
           env:
             - name: AUTH_ADDRESS
-              value: localhost
-        - name: auth
-          image: vorobevse86/kub-demo-auth:latest
+              value: "10.102.110.93"
