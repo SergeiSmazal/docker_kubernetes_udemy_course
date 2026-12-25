@@ -14,4 +14,9 @@ spec:
     spec:
       containers:
         - name: users
-          image: vorobevse86/kub-demo-users
+          image: vorobevse86/kub-demo-users:latest
+          env:
+            - name: AUTH_ADDRESS
+              value: localhost
+        - name: auth
+          image: vorobevse86/kub-demo-auth:latest
