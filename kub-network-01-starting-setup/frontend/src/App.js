@@ -4,14 +4,11 @@ import './App.css';
 import TaskList from './components/TaskList';
 import NewTask from './components/NewTask';
 
-const TASKS_API_URL =
-  process.env.REACT_APP_TASKS_API_URL || 'http://localhost:8088';
-
 function App() {
   const [tasks, setTasks] = useState([]);
 
   const fetchTasks = useCallback(function () {
-    fetch(`${TASKS_API_URL}/tasks`, {
+    fetch('/api/tasks', {
       headers: {
         'Authorization': 'Bearer abc'
       }
@@ -32,7 +29,7 @@ function App() {
   );
 
   function addTaskHandler(task) {
-    fetch(`${TASKS_API_URL}/tasks`, {
+    fetch('/api/tasks', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
